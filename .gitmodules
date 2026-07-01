@@ -1,0 +1,3 @@
+[submodule "Widoco"]
+	path = Widoco
+	url = https://github.com/dgarijo/Widoco.git
