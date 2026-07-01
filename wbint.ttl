@@ -1,7 +1,11 @@
 @prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
 @prefix wbml: <http://w3id.org/dre/wbml#> .
+@prefix rml:   <http://w3id.org/rml/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix dc: <http://purl.org/dc/terms/> .
 @prefix wbint: <http://w3id.org/dre/wbint#> .
 
 #################################################################
@@ -11,7 +15,20 @@
 <http://w3id.org/dre/wbint>
     a owl:Ontology ;
     rdfs:label "WBML Internal Vocabulary"@en ;
-    rdfs:comment "Internal computed properties assigned by the WBML-to-RML conversion pipeline. Not intended for use in WBML mapping files."@en .
+    dc:title "WBML Internal Vocabulary"@en ;
+    rdfs:comment "Internal computed properties assigned by the WBML-to-RML conversion pipeline. Not intended for use in WBML mapping files."@en ;
+    vann:preferredNamespacePrefix "wbml" ;
+    vann:preferredNamespaceUri    "http://w3id.org/dre/wbint#" ;
+    dc:title "Wikibase Mapping Language (WBML) Vocabulary"@en ;
+    dc:description "Internal parts of the vocabulary for the Wikibase Mapping Language, a mapping language that supports Wikibase-specific features such as statements, qualifiers, references, and ranks."@en ;
+    dc:abstract "Internal parts of the vocabulary for the Wikibase Mapping Language, a mapping language that supports Wikibase-specific features such as statements, qualifiers, references, and ranks."@en ;
+    dc:date "2026-07-01"^^xsd:date ;
+    dc:contributor "Élena Liu" ;
+    dc:contributor "Christophe Debruyne" ;
+    dc:contributor "Jakub Duchateau" ;
+    schema:codeRepository "https://github.com/uliege-dre-lab/wbml" ;
+    owl:versionInfo "0.0.1" ;
+    dc:license <http://purl.org/NET/rdflicense/cc-by4.0> .
 
 #################################################################
 # Internal/computed properties (used by the converter pipeline)

@@ -4,6 +4,8 @@
 @prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
 @prefix wbml: <http://w3id.org/dre/wbml#> .
 @prefix rml:   <http://w3id.org/rml/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix dc: <http://purl.org/dc/terms/> .
 
 #################################################################
 # Ontology declaration
@@ -12,7 +14,20 @@
 <http://w3id.org/dre/wbml>
     a owl:Ontology ;
     rdfs:label "Wikibase Mapping Language (WBML) Vocabulary"@en ;
-    rdfs:comment "Vocabulary for the Wikibase Mapping Language, an RML-compatible mapping language that supports Wikibase-specific features such as statements, qualifiers, references, and ranks."@en .
+    dc:title "Wikibase Mapping Language (WBML) Vocabulary"@en ;
+    rdfs:comment "Vocabulary for the Wikibase Mapping Language, an RML-compatible mapping language that supports Wikibase-specific features such as statements, qualifiers, references, and ranks."@en ;
+    vann:preferredNamespacePrefix "wbml" ;
+    vann:preferredNamespaceUri    "http://w3id.org/dre/wbml#" ;
+    dc:title "Wikibase Mapping Language (WBML) Vocabulary"@en ;
+    dc:description "Vocabulary for the Wikibase Mapping Language, a mapping language that supports Wikibase-specific features such as statements, qualifiers, references, and ranks."@en ;
+    dc:abstract "Vocabulary for the Wikibase Mapping Language, a mapping language that supports Wikibase-specific features such as statements, qualifiers, references, and ranks."@en ;
+    dc:date "2026-07-01"^^xsd:date ;
+    dc:contributor "Élena Liu" ;
+    dc:contributor "Christophe Debruyne" ;
+    dc:contributor "Jakub Duchateau" ;
+    schema:codeRepository "https://github.com/uliege-dre-lab/wbml" ;
+    owl:versionInfo "0.0.1" ;
+    dc:license <http://purl.org/NET/rdflicense/cc-by4.0> .
 
 
 #################################################################
